@@ -111,9 +111,10 @@ export default function Hero() {
                 exit={{ opacity: 0, y: -12 }}
                 transition={{ duration: 0.55, ease: [0.22, 1, 0.36, 1] }}
               >
-                <div className="inline-flex items-center gap-2 rounded-full bg-[#164A32]/70 backdrop-blur-sm border border-[#F4D58A]/55 px-4 py-1.5 shadow-sm mb-6">
+                <div className="inline-flex items-center gap-3 mb-4">
+                  <span className="h-[1.5px] w-8 bg-[#F4D58A]" />
                   <Leaf className="w-3.5 h-3.5 text-[#F4D58A]" />
-                  <span className="text-[11px] sm:text-xs font-semibold tracking-[0.2em] uppercase text-[#FFFDF7]">
+                  <span className="text-[11px] sm:text-xs font-semibold tracking-[0.24em] uppercase text-[#F4D58A]">
                     {currentSlide.badge}
                   </span>
                 </div>
