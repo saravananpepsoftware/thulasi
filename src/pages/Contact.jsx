@@ -256,21 +256,21 @@ export default function Contact() {
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Editorial Page Header */}
           <div className="text-center max-w-3xl mx-auto mb-6 sm:mb-7">
-            <div className="inline-flex items-center gap-3.5 mb-2.5">
+            <div className="inline-flex items-center gap-4 mb-3">
               <span
-                className={`h-[2px] w-11 sm:w-14 transition-colors duration-700 ${
+                className={`h-[2.5px] w-12 sm:w-16 transition-colors duration-700 ${
                   isDark ? 'bg-[#F4D58A]' : 'bg-[#B77912]'
                 }`}
               />
               <span
-                className={`text-sm sm:text-base lg:text-[1.125rem] font-bold tracking-[0.22em] uppercase transition-colors duration-700 ${
+                className={`text-xl sm:text-2xl lg:text-[2rem] font-bold tracking-[0.2em] uppercase transition-colors duration-700 ${
                   isDark ? 'text-[#F4D58A]' : 'text-[#8E5B08]'
                 }`}
               >
                 Contact Us
               </span>
               <span
-                className={`h-[2px] w-11 sm:w-14 transition-colors duration-700 ${
+                className={`h-[2.5px] w-12 sm:w-16 transition-colors duration-700 ${
                   isDark ? 'bg-[#F4D58A]' : 'bg-[#B77912]'
                 }`}
               />
