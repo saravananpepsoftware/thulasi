@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+dist-ssr/
+
+# Local environment files
+.env
+.env.*
+*.local
+
+# Raw unoptimized backup originals (all 55 optimized images live in public/images/gallery/all/)
+public/images/thulasi images/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.log

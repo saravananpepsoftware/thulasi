@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+@theme {
+  /* Thulasi Residency Brand Palette */
+  --color-gold-primary: #D99A20;
+  --color-gold-deep: #B77912;
+  --color-gold-light: #F4D58A;
+  --color-champagne: #F8EBD0;
+
+  --color-green-primary: #164A32;
+  --color-green-leaf: #43834B;
+  --color-green-soft: #E8F1E7;
+
+  --color-ivory: #FFFDF7;
+  --color-cream: #FBF5E9;
+  --color-charcoal: #2B332E;
+
+  /* Typography */
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+:root {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: #FFFDF7;
+  color: #2B332E;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-serif {
+  font-family: var(--font-serif);
+  font-variant-numeric: lining-nums tabular-nums;
+}
+
+.font-numerals {
+  font-family: "Inter", var(--font-sans);
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -0.02em;
+}
+
+/* Subtle gold hairline ornament utility */
+.gold-divider {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(217, 154, 32, 0) 0%,
+    rgba(217, 154, 32, 0.85) 50%,
+    rgba(217, 154, 32, 0) 100%
+  );
+}
+
+.gold-rule-left {
+  height: 1.5px;
+  background: linear-gradient(
+    90deg,
+    #D99A20 0%,
+    #F4D58A 70%,
+    rgba(244, 213, 138, 0) 100%
+  );
+}
+
+/* Smooth focus styles */
+:focus-visible {
+  outline: 2px solid #D99A20;
+  outline-offset: 2px;
+}
+
+/* Hide scrollbars cleanly where appropriate */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle botanical paper texture accent */
+.bg-ivory-subtle {
+  background-color: #FFFDF7;
+  background-image: radial-gradient(rgba(217, 154, 32, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Signature heritage quatrefoil / kolam line-art pattern in soft champagne gold */
+.bg-heritage-pattern {
+  background-color: #FFFBF3;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120' fill='none'%3E%3Cpath d='M60 18 C67 34 86 53 102 60 C86 67 67 86 60 102 C53 86 34 67 18 60 C34 53 53 34 60 18Z' stroke='%23D4B06A' stroke-width='0.9' stroke-opacity='0.14'/%3E%3Cpath d='M60 32 C65 44 76 55 88 60 C76 65 65 76 60 88 C55 76 44 65 32 60 C44 55 55 44 60 32Z' stroke='%23D4B06A' stroke-width='0.75' stroke-opacity='0.1'/%3E%3Ccircle cx='60' cy='60' r='3.5' stroke='%23D4B06A' stroke-width='0.8' stroke-opacity='0.14'/%3E%3Cpath d='M0 0 C8 12 18 22 30 30 M120 0 C112 12 102 22 90 30 M0 120 C8 108 18 98 30 90 M120 120 C112 108 102 98 90 90' stroke='%23D4B06A' stroke-width='0.7' stroke-opacity='0.09'/%3E%3C/svg%3E");
+  background-size: 168px 168px;
+}
+
+/* Subtle gold ornamental kolam pattern for soft sage-cream navbar */
+.navbar-heritage-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96' fill='none'%3E%3Cpath d='M48 12 C54 26 70 42 84 48 C70 54 54 70 48 84 C42 70 26 54 12 48 C26 42 42 26 48 12Z' stroke='%23B89143' stroke-width='0.95' stroke-opacity='0.24'/%3E%3Cpath d='M48 26 C52 36 60 44 70 48 C60 52 52 60 48 70 C44 60 36 52 26 48 C36 44 44 36 48 26Z' stroke='%2343834B' stroke-width='0.75' stroke-opacity='0.14'/%3E%3Ccircle cx='48' cy='48' r='3' stroke='%23B89143' stroke-width='0.85' stroke-opacity='0.24'/%3E%3Cpath d='M0 48 L8 48 M88 48 L96 48 M48 0 L48 8 M48 88 L48 96' stroke='%23B89143' stroke-width='0.75' stroke-opacity='0.18'/%3E%3C/svg%3E");
+  background-size: 84px 84px;
+}
+
+/* Interactive hanging lantern pendulum animation */
+@keyframes lantern-sway {
+  0%,
+  100% {
+    transform: rotate(-2.4deg);
+  }
+  50% {
+    transform: rotate(2.4deg);
+  }
+}
+
+@keyframes lantern-cord-pulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(217, 154, 32, 0.55);
+  }
+  50% {
+    box-shadow: 0 0 0 6px rgba(217, 154, 32, 0);
+  }
+}
+
+@keyframes night-twinkle {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.2);
+  }
+}
+
+.lantern-pendulum {
+  transform-origin: top center;
+  animation: lantern-sway 4.4s ease-in-out infinite;
+}
+
+.pull-bead-pulse {
+  animation: lantern-cord-pulse 2.4s ease-in-out infinite;
+}
+
+.night-star {
+  animation: night-twinkle var(--twinkle-duration, 3.6s) ease-in-out var(--twinkle-delay, 0s) infinite;
+}
+
+/* Peaceful flying birds animation over village sunset */
+@keyframes bird-glide {
+  0% {
+    transform: translateX(-8vw) translateY(0);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.78;
+  }
+  25% {
+    transform: translateX(22vw) translateY(-10px);
+  }
+  50% {
+    transform: translateX(52vw) translateY(-2px);
+    opacity: 0.85;
+  }
+  75% {
+    transform: translateX(80vw) translateY(-14px);
+    opacity: 0.72;
+  }
+  92% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translateX(108vw) translateY(-6px);
+    opacity: 0;
+  }
+}
+
+@keyframes bird-wing-left {
+  0%,
+  100% {
+    transform: rotate(-18deg) scaleY(1);
+  }
+  50% {
+    transform: rotate(20deg) scaleY(0.45);
+  }
+}
+
+@keyframes bird-wing-right {
+  0%,
+  100% {
+    transform: rotate(18deg) scaleY(1);
+  }
+  50% {
+    transform: rotate(-20deg) scaleY(0.45);
+  }
+}
+
+.bird-flight {
+  position: absolute;
+  left: 0;
+  will-change: transform, opacity;
+  animation: bird-glide var(--flight-duration, 24s) linear var(--flight-delay, 0s) infinite;
+}
+
+.bird-wing-l {
+  transform-origin: 24px 14px;
+  animation: bird-wing-left var(--flap-duration, 0.9s) ease-in-out infinite;
+}
+
+.bird-wing-r {
+  transform-origin: 24px 14px;
+  animation: bird-wing-right var(--flap-duration, 0.9s) ease-in-out infinite;
+}
+
