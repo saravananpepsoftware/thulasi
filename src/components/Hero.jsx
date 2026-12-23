@@ -73,7 +73,6 @@ export default function Hero() {
           loop
           playsInline
           preload="auto"
-          poster="/images/property/hero-residency.jpg"
           aria-hidden="true"
           className="w-full h-full object-cover object-center"
         >
