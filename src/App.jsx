@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
+import BackToTopButton from './components/BackToTopButton';
 import ScrollToTop from './components/ScrollToTop';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -87,6 +88,7 @@ export default function App() {
       </main>
 
       <Footer />
+      <BackToTopButton />
       <WhatsAppButton floating />
     </div>
   );
