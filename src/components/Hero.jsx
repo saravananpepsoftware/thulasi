@@ -58,7 +58,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full min-h-[68vh] sm:min-h-[78vh] lg:min-h-[84vh] flex items-end sm:items-center overflow-hidden bg-[#164A32]"
+      className="relative w-full aspect-video sm:aspect-auto sm:min-h-[78vh] lg:min-h-[84vh] flex items-end sm:items-center overflow-hidden bg-[#164A32]"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -107,7 +107,7 @@ export default function Hero() {
       />
 
       {/* Content */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-6 pt-12 sm:py-20 lg:py-28">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pb-3 sm:py-20 lg:py-28">
         <div className="max-w-xl lg:max-w-[34rem] mx-auto sm:mx-0">
           {/* Animated slide content — hidden on mobile so video stays unobstructed */}
           <div className="hidden sm:flex min-h-[268px] lg:min-h-[296px] flex-col justify-start">
