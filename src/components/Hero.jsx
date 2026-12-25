@@ -58,7 +58,7 @@ export default function Hero() {
   return (
     <section
       ref={sectionRef}
-      className="relative w-full min-h-[78vh] lg:min-h-[84vh] flex items-center overflow-hidden bg-[#164A32]"
+      className="relative w-full min-h-[68vh] sm:min-h-[78vh] lg:min-h-[84vh] flex items-end sm:items-center overflow-hidden bg-[#164A32]"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -80,9 +80,17 @@ export default function Hero() {
         </video>
       </motion.div>
 
-      {/* Deep Thulasi-green dark translucent gradient for rich contrast and clarity */}
+      {/* Subtle bottom scrim on mobile so the video shines unobstructed */}
       <div
-        className="absolute inset-0 lg:hidden"
+        className="absolute inset-0 sm:hidden"
+        style={{
+          background:
+            'linear-gradient(180deg, rgba(12,36,24,0.04) 0%, rgba(12,36,24,0.08) 65%, rgba(12,36,24,0.48) 100%)',
+        }}
+        aria-hidden="true"
+      />
+      <div
+        className="absolute inset-0 hidden sm:block lg:hidden"
         style={{
           background:
             'linear-gradient(180deg, rgba(16,44,30,0.68) 0%, rgba(16,44,30,0.74) 55%, rgba(16,44,30,0.60) 100%)',
@@ -99,10 +107,10 @@ export default function Hero() {
       />
 
       {/* Content */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
-        <div className="max-w-xl lg:max-w-[34rem]">
-          {/* Animated slide content with fixed min-height to prevent button jump */}
-          <div className="min-h-[215px] sm:min-h-[268px] lg:min-h-[296px] flex flex-col justify-start">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-6 pt-12 sm:py-20 lg:py-28">
+        <div className="max-w-xl lg:max-w-[34rem] mx-auto sm:mx-0">
+          {/* Animated slide content — hidden on mobile so video stays unobstructed */}
+          <div className="hidden sm:flex min-h-[268px] lg:min-h-[296px] flex-col justify-start">
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeIndex}
@@ -142,27 +150,27 @@ export default function Hero() {
             </AnimatePresence>
           </div>
 
-          {/* Static CTA buttons (stay anchored during text transitions) */}
-          <div className="flex flex-col sm:flex-row gap-3.5 mt-7">
+          {/* Static CTA buttons — compact side-by-side on mobile */}
+          <div className="flex flex-row justify-center sm:justify-start gap-2.5 sm:gap-3.5 sm:mt-7">
             <Link
               to="/rooms"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#D99A20] text-[#FFFDF7] border border-[#F4D58A]/50 px-7 py-3.5 text-sm font-medium tracking-wide hover:bg-[#B77912] shadow-[0_8px_24px_rgba(0,0,0,0.22)] transition-all duration-300"
+              className="inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full bg-[#D99A20] text-[#FFFDF7] border border-[#F4D58A]/50 px-4 py-2 sm:px-7 sm:py-3.5 text-xs sm:text-sm font-medium tracking-wide hover:bg-[#B77912] shadow-[0_8px_24px_rgba(0,0,0,0.22)] transition-all duration-300 whitespace-nowrap"
             >
               <span>Explore Our Rooms</span>
-              <ArrowRight className="w-4 h-4 text-[#FFFDF7]" />
+              <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#FFFDF7]" />
             </Link>
 
             <Link
               to="/contact"
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-[#FFFDF7]/15 backdrop-blur-sm text-[#FFFDF7] border border-[#FFFDF7]/55 px-7 py-3.5 text-sm font-medium tracking-wide hover:bg-[#FFFDF7] hover:text-[#164A32] transition-all duration-300"
+              className="inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full bg-[#0C3320]/65 sm:bg-[#FFFDF7]/15 backdrop-blur-sm text-[#FFFDF7] border border-[#FFFDF7]/55 px-4 py-2 sm:px-7 sm:py-3.5 text-xs sm:text-sm font-medium tracking-wide hover:bg-[#FFFDF7] hover:text-[#164A32] transition-all duration-300 whitespace-nowrap"
             >
-              <Phone className="w-4 h-4 text-[#F4D58A]" />
+              <Phone className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-[#F4D58A]" />
               <span>Contact Us</span>
             </Link>
           </div>
 
-          {/* Slide indicators & location */}
-          <div className="mt-8 flex flex-wrap items-center gap-5">
+          {/* Slide indicators & location (tablet/desktop) */}
+          <div className="hidden sm:flex mt-8 flex-wrap items-center gap-5">
             <div
               className="flex items-center gap-2"
               role="tablist"
