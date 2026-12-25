@@ -30,7 +30,8 @@ body {
   background-color: #FFFDF7;
   color: #2B332E;
   font-family: var(--font-sans);
-  overflow-x: hidden;
+  overflow-x: clip;
+  max-width: 100%;
 }
 
 h1,

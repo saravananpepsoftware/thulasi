@@ -79,10 +79,10 @@ export default function RoomCard({ room, index = 0 }) {
         </p>
 
         {/* Pill Action Buttons */}
-        <div className="grid grid-cols-2 gap-2.5 mt-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mt-auto">
           <Link
             to={`/rooms#${room.id}`}
-            className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#D9B972] bg-[#FFFDF7] text-[#10442C] px-3 py-2.5 text-[12.5px] sm:text-[13px] font-semibold hover:bg-[#FDF5E2] hover:border-[#D99A20] transition-colors whitespace-nowrap"
+            className="inline-flex items-center justify-center gap-1.5 rounded-full border border-[#D9B972] bg-[#FFFDF7] text-[#10442C] px-3 py-2.5 text-[13px] font-semibold hover:bg-[#FDF5E2] hover:border-[#D99A20] transition-colors whitespace-nowrap"
           >
             <span>Explore Room</span>
             <ArrowRight className="w-3.5 h-3.5 shrink-0" />
@@ -92,7 +92,7 @@ export default function RoomCard({ room, index = 0 }) {
             href={buildRoomWhatsAppUrl(room.name, room.priceFormatted)}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#10442C] text-[#FFFDF7] border border-[#10442C] px-3 py-2.5 text-[12.5px] sm:text-[13px] font-semibold hover:bg-[#19573a] hover:border-[#D99A20] shadow-sm transition-colors whitespace-nowrap"
+            className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#10442C] text-[#FFFDF7] border border-[#10442C] px-3 py-2.5 text-[13px] font-semibold hover:bg-[#19573a] hover:border-[#D99A20] shadow-sm transition-colors whitespace-nowrap"
           >
             <CalendarCheck className="w-3.5 h-3.5 text-[#E8CF8E] shrink-0" />
             <span>Book Now</span>

@@ -79,7 +79,7 @@ export default function GalleryGrid({ images, showFilters = true }) {
       {/* Responsive masonry-inspired grid */}
       <motion.div
         layout
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6 auto-rows-[240px] sm:auto-rows-[270px]"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 auto-rows-[215px] sm:auto-rows-[270px]"
       >
         <AnimatePresence mode="popLayout">
           {filteredImages.map((img, idx) => (

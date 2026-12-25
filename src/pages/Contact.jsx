@@ -305,6 +305,21 @@ export default function Contact() {
               />
               <span className="h-[1px] w-14 bg-gradient-to-l from-transparent to-[#D99A20]" />
             </div>
+
+            {/* Mobile-only light/dark toggle button matching the hanging lantern */}
+            <div className="sm:hidden mt-4 flex justify-center">
+              <button
+                type="button"
+                onClick={toggleLight}
+                className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold tracking-wider uppercase border transition-colors ${
+                  isDark
+                    ? 'bg-[#F4D58A] text-[#0B1E14] border-[#FFFDF7]/70'
+                    : 'bg-[#0E442A] text-[#FFFDF7] border-[#F4D58A]/60'
+                }`}
+              >
+                <span>{isDark ? 'Turn Light On' : 'Turn Light Off'}</span>
+              </button>
+            </div>
           </div>
 
           {/* Two-Column Modern Contact Split */}

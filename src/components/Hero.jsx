@@ -99,10 +99,10 @@ export default function Hero() {
       />
 
       {/* Content */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-20 lg:py-28">
         <div className="max-w-xl lg:max-w-[34rem]">
           {/* Animated slide content with fixed min-height to prevent button jump */}
-          <div className="min-h-[250px] sm:min-h-[268px] lg:min-h-[296px] flex flex-col justify-start">
+          <div className="min-h-[215px] sm:min-h-[268px] lg:min-h-[296px] flex flex-col justify-start">
             <AnimatePresence mode="wait">
               <motion.div
                 key={activeIndex}
@@ -119,7 +119,7 @@ export default function Hero() {
                   </span>
                 </div>
 
-                <h1 className="font-serif text-4xl sm:text-5xl lg:text-[3.65rem] font-semibold text-[#FFFDF7] leading-[1.09] tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.28)]">
+                <h1 className="font-serif text-[2.2rem] sm:text-5xl lg:text-[3.65rem] font-semibold text-[#FFFDF7] leading-[1.1] tracking-tight drop-shadow-[0_2px_10px_rgba(0,0,0,0.28)]">
                   {currentSlide.title}
                 </h1>
 
