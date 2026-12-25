@@ -127,8 +127,8 @@ export default function Contact() {
           }`}
         />
 
-        {/* Interactive Pendulum Hanging Brass Lantern + Pull Thread */}
-        <div className="hidden sm:block absolute -top-2 right-3 lg:right-7 z-30">
+        {/* Interactive Pendulum Hanging Brass Lantern + Pull Thread (all screen sizes) */}
+        <div className="block absolute -top-2 right-1 sm:right-3 lg:right-7 z-30">
           <motion.div
             key={swingPulse}
             initial={swingPulse > 0 ? { rotate: isDark ? 6 : -6 } : false}
@@ -156,7 +156,7 @@ export default function Contact() {
                   src="/images/decor/hanging-lantern.png"
                   alt={isDark ? 'Lantern turned off' : 'Glowing hanging brass lantern'}
                   draggable={false}
-                  className={`pointer-events-none select-none relative w-16 lg:w-20 h-auto transition-all duration-700 ${
+                  className={`pointer-events-none select-none relative w-11 sm:w-16 lg:w-20 h-auto transition-all duration-700 ${
                     isDark
                       ? 'brightness-[0.42] saturate-[0.22] contrast-[1.08] drop-shadow-[0_12px_20px_rgba(0,0,0,0.55)]'
                       : 'brightness-105 saturate-110 drop-shadow-[0_12px_24px_rgba(183,121,18,0.28)]'
@@ -205,14 +205,14 @@ export default function Contact() {
 
                 {/* Tactile brass knot & highlighted interactive Pull Here button */}
                 <span
-                  className={`pull-bead-pulse mt-0.5 inline-flex items-center gap-1 whitespace-nowrap rounded-full px-3.5 py-1.5 text-[10.5px] font-bold tracking-[0.1em] uppercase border transition-all duration-300 group-hover:scale-105 group-active:scale-95 ${
+                  className={`pull-bead-pulse mt-0.5 inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 sm:px-3.5 py-1 sm:py-1.5 text-[8.5px] sm:text-[10.5px] font-bold tracking-[0.1em] uppercase border transition-all duration-300 group-hover:scale-105 group-active:scale-95 ${
                     isDark
                       ? 'bg-gradient-to-b from-[#F4D58A] to-[#D99A20] text-[#0B1E14] border-[#FFFDF7]/75 shadow-[0_6px_18px_rgba(244,213,138,0.45)]'
                       : 'bg-gradient-to-b from-[#1A583B] to-[#0E442A] text-[#FFFDF7] border-[#F4D58A]/75 shadow-[0_6px_18px_rgba(14,68,42,0.32)] group-hover:from-[#D99A20] group-hover:to-[#B77912]'
                   }`}
                 >
                   <span>Pull Here</span>
-                  <ArrowDown className="w-3 h-3 animate-bounce" strokeWidth={2.5} />
+                  <ArrowDown className="w-2.5 h-2.5 sm:w-3 sm:h-3 animate-bounce" strokeWidth={2.5} />
                 </span>
               </button>
             </div>
@@ -304,21 +304,6 @@ export default function Contact() {
                 strokeWidth={1.6}
               />
               <span className="h-[1px] w-14 bg-gradient-to-l from-transparent to-[#D99A20]" />
-            </div>
-
-            {/* Mobile-only light/dark toggle button matching the hanging lantern */}
-            <div className="sm:hidden mt-4 flex justify-center">
-              <button
-                type="button"
-                onClick={toggleLight}
-                className={`inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-xs font-bold tracking-wider uppercase border transition-colors ${
-                  isDark
-                    ? 'bg-[#F4D58A] text-[#0B1E14] border-[#FFFDF7]/70'
-                    : 'bg-[#0E442A] text-[#FFFDF7] border-[#F4D58A]/60'
-                }`}
-              >
-                <span>{isDark ? 'Turn Light On' : 'Turn Light Off'}</span>
-              </button>
             </div>
           </div>
 
