@@ -29,7 +29,7 @@ export default function Rooms() {
     <>
       <PageMeta
         title="Rooms & Tariff"
-        description="View room categories and tariffs at Thulasi Residency, Mannargudi: Suit Room (₹1,500), Deluxe Room (₹3,000), and Premium Room (₹3,500)."
+        description="View room categories and tariffs at Thulasi Residency, Mannargudi: Suit Room (₹2,000), Deluxe Room (₹3,000), and Premium Room (₹3,500)."
       />
 
       {/* Page Hero with full uncut Rooms & Tariff banner */}
