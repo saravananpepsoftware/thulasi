@@ -31,8 +31,8 @@ export const SITE = {
       icon: 'Sparkles',
     },
     {
-      title: 'Complimentary Breakfast',
-      description: 'Start your morning refreshed with a warm, homely breakfast.',
+      title: 'Complimentary Breakfast (Veg Only)',
+      description: 'Start your morning refreshed with a warm, homely pure veg breakfast.',
       icon: 'Coffee',
     },
     {

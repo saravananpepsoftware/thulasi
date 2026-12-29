@@ -43,7 +43,7 @@ export default function Home() {
     <>
       <PageMeta
         title="Peaceful Village Stay in Mannargudi"
-        description="Experience peaceful village hospitality at Thulasi Residency, Mannargudi, Tamil Nadu. Spotless AC rooms, complimentary breakfast, reliable Wi-Fi, and warm homestay care."
+        description="Experience peaceful village hospitality at Thulasi Residency, Mannargudi, Tamil Nadu. Spotless AC rooms, complimentary breakfast (veg only), reliable Wi-Fi, and warm homestay care."
       />
 
       {/* Section 1: Hero */}
@@ -199,7 +199,7 @@ export default function Home() {
                 {[
                   { label: 'Neat Private Accommodation', icon: BedDouble },
                   { label: 'Peaceful Village Atmosphere', icon: Trees },
-                  { label: 'Complimentary Breakfast', icon: Coffee },
+                  { label: 'Complimentary Breakfast (Veg Only)', icon: Coffee },
                   { label: 'Reliable Wi-Fi Access', icon: Wifi },
                 ].map((item) => {
                   const Icon = item.icon;
@@ -384,7 +384,7 @@ export default function Home() {
                 { label: 'Spotless Rooms', icon: BedDouble },
                 { label: 'Air-Conditioned', icon: Snowflake },
                 { label: 'Wi-Fi Access', icon: Wifi },
-                { label: 'Complimentary Breakfast', icon: Coffee },
+                { label: 'Complimentary Breakfast (Veg Only)', icon: Coffee },
               ].map((pill) => {
                 const Icon = pill.icon;
                 return (
@@ -505,9 +505,9 @@ export default function Home() {
                 visualIcon: AirVent,
               },
               {
-                title: 'Complimentary Breakfast',
+                title: 'Complimentary Breakfast (Veg Only)',
                 description:
-                  'Start your morning refreshed with a warm, homely breakfast.',
+                  'Start your morning refreshed with a warm, homely pure veg breakfast.',
                 icon: Utensils,
                 accentColor: 'border-b-[#C88E1F]/85 border-r-[#C88E1F]/85',
                 topAccent: 'border-t-[#164A32]/45 border-l-[#164A32]/45',

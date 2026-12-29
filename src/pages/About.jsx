@@ -11,7 +11,7 @@ const EDITORIAL_SECTIONS = [
   {
     eyebrow: 'Our Story',
     title: 'Hospitality Rooted in Simplicity',
-    body: 'Thulasi Residency is a welcoming accommodation designed for guests who appreciate peaceful surroundings, cleanliness and homely comfort. Built around the idea of simple village living, we offer neat private accommodation, complimentary breakfast and reliable Wi-Fi.',
+    body: 'Thulasi Residency is a welcoming accommodation designed for guests who appreciate peaceful surroundings, cleanliness and homely comfort. Built around the idea of simple village living, we offer neat private accommodation, complimentary breakfast (veg only) and reliable Wi-Fi.',
     image: '/images/property/property-courtyard.jpg',
     alt: 'Peaceful sit-out verandah at Thulasi Residency',
     icon: HomeIcon,
@@ -43,7 +43,7 @@ const EDITORIAL_SECTIONS = [
   {
     eyebrow: 'Rest & Ease',
     title: 'Guest Comfort',
-    body: 'With neat private accommodation, complimentary breakfast, and reliable Wi-Fi, guests enjoy the simple essentials that make both short visits and longer stays effortless and restful.',
+    body: 'With neat private accommodation, complimentary breakfast (veg only), and reliable Wi-Fi, guests enjoy the simple essentials that make both short visits and longer stays effortless and restful.',
     image: '/images/gallery/gallery-lounge.jpg',
     alt: 'Welcoming reception and living lounge at Thulasi Residency',
     icon: Leaf,
@@ -152,7 +152,7 @@ export default function About() {
             </p>
             <p className="mt-6 text-[15px] sm:text-base text-[#3D4A42] leading-relaxed max-w-2xl mx-auto">
               Built around the idea of simple village living, we offer neat
-              private accommodation, complimentary breakfast and reliable Wi-Fi.
+              private accommodation, complimentary breakfast (veg only) and reliable Wi-Fi.
               With three years of warm homestay hospitality, our focus remains on
               making every guest feel comfortable, relaxed and at home.
             </p>

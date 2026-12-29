@@ -27,7 +27,7 @@ const HERO_SLIDES = [
     badge: 'Warm Hospitality',
     title: 'Spotless Rooms, Thoughtful Care.',
     description:
-      'With spotless AC rooms, complimentary breakfast and reliable Wi-Fi, we bring three years of warm homestay hospitality to every stay.',
+      'With spotless AC rooms, complimentary breakfast (veg only) and reliable Wi-Fi, we bring three years of warm homestay hospitality to every stay.',
   },
 ];
 
