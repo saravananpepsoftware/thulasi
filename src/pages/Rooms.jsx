@@ -186,6 +186,23 @@ export default function Rooms() {
                         {room.count === 1 ? 'Room' : 'Rooms'}
                       </span>
                     </div>
+
+                    <div className="rounded-2xl bg-[#E8F1E7]/90 border border-[#2F7A3E]/35 px-5 py-3 flex flex-col justify-center">
+                      <span className="text-[11px] font-semibold tracking-wider uppercase text-[#4C5A51] block">
+                        Food
+                      </span>
+                      <span className="inline-flex items-center gap-2 mt-0.5">
+                        <span
+                          aria-hidden="true"
+                          className="inline-flex items-center justify-center w-4 h-4 rounded-[3px] border-[1.5px] border-[#1F7A36]"
+                        >
+                          <span className="w-2 h-2 rounded-full bg-[#1F7A36]" />
+                        </span>
+                        <span className="font-sans text-lg sm:text-[1.2rem] font-bold text-[#164A32] leading-tight">
+                          Veg Only
+                        </span>
+                      </span>
+                    </div>
                   </div>
 
                   <p className="text-[15px] sm:text-base text-[#3D4A42] leading-relaxed mb-8">
