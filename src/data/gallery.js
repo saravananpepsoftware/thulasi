@@ -7,6 +7,15 @@ export const GALLERY_CATEGORIES = ['All', 'Rooms', 'Interiors', 'Property', 'Sur
 
 export const GALLERY_IMAGES = [
   {
+    "id": "gal-pool",
+    "src": "/images/property/swimming-pool.jpg",
+    "alt": "Aerial view of the swimming pool surrounded by lush greenery and flowering gardens at Thulasi Residency",
+    "title": "Swimming Pool",
+    "category": "Property",
+    "featured": true,
+    "span": "md:col-span-2 md:row-span-1"
+  },
+  {
     "id": "gal-1",
     "src": "/images/gallery/all/thulasi-01.jpg",
     "alt": "Traditional Entrance at Thulasi Residency, Mannargudi",

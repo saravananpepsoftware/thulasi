@@ -36,8 +36,8 @@ const EDITORIAL_SECTIONS = [
     eyebrow: 'Surroundings',
     title: 'Peaceful Village Living',
     body: 'Set in the quiet neighbourhood of Aathinath Nagar in Mannargudi, Thulasi Residency offers a gentle pause from hurried schedules. Step outside to fresh morning air and the calm rhythm of village life in Tamil Nadu.',
-    image: '/images/gallery/gallery-garden-day.jpg',
-    alt: 'Peaceful green garden under mango trees at Thulasi Residency',
+    image: '/images/property/swimming-pool.jpg',
+    alt: 'Swimming pool surrounded by green trees and gardens at Thulasi Residency',
     icon: Trees,
   },
   {

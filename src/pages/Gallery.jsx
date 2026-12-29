@@ -89,8 +89,8 @@ export default function Gallery() {
                 transition={{ duration: 0.75, delay: 0.52, ease: [0.22, 1, 0.36, 1] }}
                 className="text-[13px] sm:text-base text-[#3D4A42] leading-relaxed"
               >
-                Explore all 55 spaces, rooms, interiors and serene garden
-                moments at Thulasi Residency.
+                Explore all 56 spaces, rooms, swimming pool, interiors and
+                serene garden moments at Thulasi Residency.
               </motion.p>
             </div>
           </div>
