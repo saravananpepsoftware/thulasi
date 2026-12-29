@@ -37,7 +37,7 @@ const ICON_MAP = {
 };
 
 export default function Home() {
-  const previewImages = GALLERY_IMAGES.filter((img) => img.featured).slice(0, 6);
+  const previewImages = GALLERY_IMAGES.filter((img) => img.featured).slice(0, 7);
 
   return (
     <>
@@ -750,7 +750,7 @@ export default function Home() {
               const spanClass =
                 idx === 0
                   ? 'sm:col-span-2 lg:col-span-2 lg:row-span-2'
-                  : idx === 5
+                  : idx >= 5
                   ? 'sm:col-span-2 lg:col-span-2'
                   : '';
               return (
