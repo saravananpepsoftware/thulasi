@@ -13,7 +13,7 @@ export const GALLERY_IMAGES = [
     "title": "Swimming Pool",
     "category": "Property",
     "featured": true,
-    "span": "md:col-span-2 md:row-span-1"
+    "span": "md:col-span-2 lg:col-span-3 md:row-span-1"
   },
   {
     "id": "gal-1",
@@ -121,7 +121,7 @@ export const GALLERY_IMAGES = [
     "title": "Corner Wooden Sofa Lounge",
     "category": "Interiors",
     "featured": false,
-    "span": "md:col-span-2 md:row-span-1"
+    "span": "md:col-span-2 lg:col-span-3 md:row-span-1"
   },
   {
     "id": "gal-13",
@@ -229,7 +229,7 @@ export const GALLERY_IMAGES = [
     "title": "Guest Bedroom Side View",
     "category": "Rooms",
     "featured": false,
-    "span": "md:col-span-2 md:row-span-1"
+    "span": "md:col-span-2 lg:col-span-3 md:row-span-1"
   },
   {
     "id": "gal-25",
@@ -355,7 +355,7 @@ export const GALLERY_IMAGES = [
     "title": "Evening Garden Lights",
     "category": "Surroundings",
     "featured": false,
-    "span": "md:col-span-2 md:row-span-1"
+    "span": "md:col-span-2 lg:col-span-3 md:row-span-1"
   },
   {
     "id": "gal-39",
