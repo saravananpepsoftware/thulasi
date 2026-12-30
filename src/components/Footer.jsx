@@ -27,9 +27,9 @@ export default function Footer() {
       />
 
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-14 pb-20 sm:pb-24">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 lg:gap-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
           {/* Brand Column */}
-          <div className="sm:col-span-2 lg:col-span-1">
+          <div className="sm:col-span-2 lg:col-span-4">
             <Link to="/" className="inline-flex items-center gap-3 mb-4">
               <div className="w-14 h-14 shrink-0">
                 <img
@@ -82,7 +82,7 @@ export default function Footer() {
           </div>
 
           {/* Room Categories */}
-          <div>
+          <div className="lg:col-span-2">
             <h3 className="font-serif text-xl font-semibold text-[#FFFDF7] mb-2 drop-shadow-sm">
               Room Categories
             </h3>
@@ -102,53 +102,84 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Contact Details */}
-          <div>
+          {/* Contact Details — Two Separate Addresses */}
+          <div className="sm:col-span-2 lg:col-span-6">
             <h3 className="font-serif text-xl font-semibold text-[#FFFDF7] mb-2 drop-shadow-sm">
               Contact Details
             </h3>
             <div className="w-10 h-[1.5px] bg-[#F4D58A] mb-4" />
-            <ul className="space-y-3 text-sm font-medium text-[#F4EFE3]">
-              <li className="flex items-start gap-2.5 drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]">
-                <MapPin className="w-4 h-4 text-[#F4D58A] shrink-0 mt-1" />
-                <span>
-                  {SITE.addressLines.map((line, i) => (
-                    <span key={i} className="block leading-snug">
-                      {line}
-                    </span>
-                  ))}
-                </span>
-              </li>
-              <li>
-                <a
-                  href={`tel:+91${SITE.phoneRaw}`}
-                  className="font-numerals inline-flex items-center gap-2.5 hover:text-[#F4D58A] transition-colors drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
-                >
-                  <Phone className="w-4 h-4 text-[#F4D58A] shrink-0" />
-                  <span>{SITE.phoneDisplay}</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`mailto:${SITE.email}`}
-                  className="inline-flex items-center gap-2.5 hover:text-[#F4D58A] transition-colors break-all drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
-                >
-                  <Mail className="w-4 h-4 text-[#F4D58A] shrink-0" />
-                  <span>{SITE.email}</span>
-                </a>
-              </li>
-              <li className="pt-1">
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              {/* Thulasi Residency Address */}
+              <div className="text-sm font-medium text-[#F4EFE3] drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]">
+                <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-[#F4D58A] mb-2">
+                  Thulasi Residency
+                </p>
+                <div className="flex items-start gap-2.5">
+                  <MapPin className="w-4 h-4 text-[#F4D58A] shrink-0 mt-1" />
+                  <address className="not-italic leading-snug">
+                    {SITE.addressLines.map((line, i) => (
+                      <span key={i} className="block">
+                        {line}
+                      </span>
+                    ))}
+                  </address>
+                </div>
                 <a
                   href={SITE.mapDirectionsUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs font-bold tracking-wide uppercase text-[#F4D58A] hover:text-[#FFFDF7] transition-colors drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)]"
+                  className="mt-2.5 ml-6 inline-flex items-center gap-1 text-[11px] font-bold tracking-wide uppercase text-[#F4D58A] hover:text-[#FFFDF7] transition-colors"
                 >
-                  <span>Google Maps Directions</span>
+                  <span>Directions</span>
                   <ArrowUpRight className="w-3.5 h-3.5" />
                 </a>
-              </li>
-            </ul>
+              </div>
+
+              {/* Thulasi Holidays Address */}
+              <div className="text-sm font-medium text-[#F4EFE3] drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]">
+                <p className="text-[11px] font-bold tracking-[0.16em] uppercase text-[#F4D58A] mb-2">
+                  Thulasi Holidays
+                </p>
+                <div className="flex items-start gap-2.5">
+                  <MapPin className="w-4 h-4 text-[#F4D58A] shrink-0 mt-1" />
+                  <address className="not-italic leading-snug">
+                    {SITE.holidaysAddressLines.map((line, i) => (
+                      <span key={i} className="block">
+                        {line}
+                      </span>
+                    ))}
+                  </address>
+                </div>
+                <a
+                  href={SITE.holidaysMapDirectionsUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2.5 ml-6 inline-flex items-center gap-1 text-[11px] font-bold tracking-wide uppercase text-[#F4D58A] hover:text-[#FFFDF7] transition-colors"
+                >
+                  <span>Directions</span>
+                  <ArrowUpRight className="w-3.5 h-3.5" />
+                </a>
+              </div>
+            </div>
+
+            {/* Shared Phone & Email */}
+            <div className="mt-5 pt-4 border-t border-[#FFFDF7]/20 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 text-sm font-medium text-[#F4EFE3]">
+              <a
+                href={`tel:+91${SITE.phoneRaw}`}
+                className="font-numerals inline-flex items-center gap-2 hover:text-[#F4D58A] transition-colors drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
+              >
+                <Phone className="w-4 h-4 text-[#F4D58A] shrink-0" />
+                <span>{SITE.phoneDisplay}</span>
+              </a>
+              <a
+                href={`mailto:${SITE.email}`}
+                className="inline-flex items-center gap-2 hover:text-[#F4D58A] transition-colors break-all drop-shadow-[0_1px_2px_rgba(0,0,0,0.4)]"
+              >
+                <Mail className="w-4 h-4 text-[#F4D58A] shrink-0" />
+                <span>{SITE.email}</span>
+              </a>
+            </div>
           </div>
         </div>
       </div>
