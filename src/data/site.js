@@ -24,6 +24,14 @@ export const SITE = {
     'https://www.google.com/maps/search/?api=1&query=No.+484%2F3%2C+Aathinath+Nagar%2C+Rendam+Sethi%2C+T.T.P.+Road%2C+Mannargudi+614001%2C+Thiruvarur+District%2C+Tamil+Nadu%2C+India',
   mapEmbedUrl:
     'https://maps.google.com/maps?q=Aathinath%20Nagar%2C%20Rendam%20Sethi%2C%20TTP%20Road%2C%20Mannargudi%2C%20614001%2C%20Tamil%20Nadu%2C%20India&t=&z=14&ie=UTF8&iwloc=&output=embed',
+  holidaysAddressLines: [
+    '100/7, Pillaiyar kovil street,',
+    'Thenbathi - 614016,',
+    'Mannargudi,',
+    'Thiruvarur dist.',
+  ],
+  holidaysMapDirectionsUrl:
+    'https://www.google.com/maps/search/?api=1&query=100%2F7%2C+Pillaiyar+kovil+street%2C+Thenbathi+614016%2C+Mannargudi%2C+Thiruvarur+District%2C+Tamil+Nadu%2C+India',
   highlights: [
     {
       title: '10 Spotless AC Rooms',

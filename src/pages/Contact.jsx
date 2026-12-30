@@ -482,12 +482,13 @@ export default function Contact() {
                   </div>
                 </div>
 
-                {/* Address Row */}
+                {/* Address Row — Both Properties */}
                 <div
-                  className={`p-5 sm:px-6 flex-1 flex flex-col justify-between transition-colors duration-300 ${
+                  className={`p-5 sm:px-6 flex-1 flex flex-col justify-between gap-4 transition-colors duration-300 ${
                     isDark ? 'hover:bg-[#163827]/70' : 'hover:bg-[#FCF8F0]/70'
                   }`}
                 >
+                  {/* Thulasi Residency Address */}
                   <div className="flex items-start gap-3.5">
                     <div
                       className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 mt-0.5 transition-colors duration-700 ${
@@ -501,16 +502,16 @@ export default function Contact() {
                         strokeWidth={1.9}
                       />
                     </div>
-                    <div>
+                    <div className="flex-1">
                       <p
                         className={`text-[10px] font-bold tracking-[0.18em] uppercase mb-1 transition-colors duration-700 ${
                           isDark ? 'text-[#F4D58A]' : 'text-[#B77912]'
                         }`}
                       >
-                        Location
+                        Thulasi Residency
                       </p>
                       <address
-                        className={`not-italic text-[12.5px] leading-relaxed transition-colors duration-700 ${
+                        className={`not-italic text-[12px] leading-relaxed transition-colors duration-700 ${
                           isDark ? 'text-[#D4E2D6]' : 'text-[#35433B]'
                         }`}
                       >
@@ -520,18 +521,68 @@ export default function Contact() {
                           </span>
                         ))}
                       </address>
+                      <a
+                        href={SITE.mapDirectionsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-[#C48B14] text-[#FFFDF7] px-4 py-1.5 text-[11px] font-semibold hover:bg-[#A67410] transition-colors shadow-sm"
+                      >
+                        <Navigation className="w-3 h-3" />
+                        <span>Get Directions</span>
+                      </a>
                     </div>
                   </div>
-                  <div className="pl-[50px] mt-3.5">
-                    <a
-                      href={SITE.mapDirectionsUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-full bg-[#C48B14] text-[#FFFDF7] px-5 py-2 text-[11.5px] font-semibold hover:bg-[#A67410] transition-colors shadow-sm"
+
+                  {/* Subtle Divider */}
+                  <div
+                    className={`h-[1px] w-full transition-colors duration-700 ${
+                      isDark ? 'bg-[#F4D58A]/15' : 'bg-[#EFE4CE]'
+                    }`}
+                  />
+
+                  {/* Thulasi Holidays Address */}
+                  <div className="flex items-start gap-3.5">
+                    <div
+                      className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 mt-0.5 transition-colors duration-700 ${
+                        isDark ? 'bg-[#F4D58A]/14' : 'bg-[#E6EFE2]'
+                      }`}
                     >
-                      <Navigation className="w-3 h-3" />
-                      <span>Get Directions</span>
-                    </a>
+                      <MapPin
+                        className={`w-4 h-4 transition-colors duration-700 ${
+                          isDark ? 'text-[#F4D58A]' : 'text-[#10442C]'
+                        }`}
+                        strokeWidth={1.9}
+                      />
+                    </div>
+                    <div className="flex-1">
+                      <p
+                        className={`text-[10px] font-bold tracking-[0.18em] uppercase mb-1 transition-colors duration-700 ${
+                          isDark ? 'text-[#F4D58A]' : 'text-[#B77912]'
+                        }`}
+                      >
+                        Thulasi Holidays
+                      </p>
+                      <address
+                        className={`not-italic text-[12px] leading-relaxed transition-colors duration-700 ${
+                          isDark ? 'text-[#D4E2D6]' : 'text-[#35433B]'
+                        }`}
+                      >
+                        {SITE.holidaysAddressLines.map((line, i) => (
+                          <span key={i} className="block">
+                            {line}
+                          </span>
+                        ))}
+                      </address>
+                      <a
+                        href={SITE.holidaysMapDirectionsUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="mt-2.5 inline-flex items-center gap-1.5 rounded-full bg-[#C48B14] text-[#FFFDF7] px-4 py-1.5 text-[11px] font-semibold hover:bg-[#A67410] transition-colors shadow-sm"
+                      >
+                        <Navigation className="w-3 h-3" />
+                        <span>Get Directions</span>
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
