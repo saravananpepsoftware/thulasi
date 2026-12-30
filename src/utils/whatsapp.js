@@ -21,6 +21,7 @@ export function buildContactWhatsAppUrl(form) {
     form.checkIn ? `Check-in: ${form.checkIn}` : null,
     form.checkOut ? `Check-out: ${form.checkOut}` : null,
     form.guests ? `Guests: ${form.guests}` : null,
+    form.property ? `Property: ${form.property}` : null,
     form.roomPreference ? `Room Preference: ${form.roomPreference}` : null,
     form.message ? `Message: ${form.message}` : null,
   ].filter(Boolean);

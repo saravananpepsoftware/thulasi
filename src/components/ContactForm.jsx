@@ -8,11 +8,12 @@ import {
   Phone,
   Users,
   BedDouble,
+  Building2,
   MessageSquare,
   Leaf,
 } from 'lucide-react';
 import { WhatsAppIcon } from './WhatsAppButton';
-import { ROOMS } from '../data/rooms';
+import { ROOMS, HOLIDAY_ROOMS } from '../data/rooms';
 import { buildContactWhatsAppUrl, buildMailtoUrl } from '../utils/whatsapp';
 
 const INITIAL_STATE = {
@@ -22,7 +23,8 @@ const INITIAL_STATE = {
   checkIn: '',
   checkOut: '',
   guests: '2',
-  roomPreference: 'Suit Room',
+  property: 'Thulasi Residency',
+  roomPreference: ROOMS[0].name,
   message: '',
 };
 
@@ -50,9 +52,21 @@ export default function ContactForm({ isDark = false }) {
     return next;
   };
 
+  const activeRooms =
+    form.property === 'Thulasi Holidays' ? HOLIDAY_ROOMS : ROOMS;
+
   const handleChange = (e) => {
     const { name, value } = e.target;
-    setForm((prev) => ({ ...prev, [name]: value }));
+    if (name === 'property') {
+      const nextList = value === 'Thulasi Holidays' ? HOLIDAY_ROOMS : ROOMS;
+      setForm((prev) => ({
+        ...prev,
+        property: value,
+        roomPreference: nextList[0].name,
+      }));
+    } else {
+      setForm((prev) => ({ ...prev, [name]: value }));
+    }
     if (errors[name]) {
       setErrors((prev) => ({ ...prev, [name]: '' }));
     }
@@ -325,7 +339,38 @@ export default function ContactForm({ isDark = false }) {
             )}
           </div>
 
-          {/* Room Preference */}
+          {/* Property Selection */}
+          <div>
+            <label htmlFor="property" className={labelClass}>
+              <Building2 className={`w-3.5 h-3.5 ${iconColor}`} />
+              <span>Property</span>
+            </label>
+            <div className="relative">
+              <Building2 className={`pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 ${iconColor}`} />
+              <select
+                id="property"
+                name="property"
+                value={form.property}
+                onChange={handleChange}
+                className={`${inputBase} pl-10 pr-4 ${defaultInputBorder}`}
+              >
+                <option
+                  value="Thulasi Residency"
+                  className={isDark ? 'bg-[#0C2116] text-[#FFFDF7]' : ''}
+                >
+                  Thulasi Residency
+                </option>
+                <option
+                  value="Thulasi Holidays"
+                  className={isDark ? 'bg-[#0C2116] text-[#FFFDF7]' : ''}
+                >
+                  Thulasi Holidays
+                </option>
+              </select>
+            </div>
+          </div>
+
+          {/* Room Preference (dynamic based on selected property) */}
           <div>
             <label htmlFor="roomPreference" className={labelClass}>
               <BedDouble className={`w-3.5 h-3.5 ${iconColor}`} />
@@ -340,13 +385,14 @@ export default function ContactForm({ isDark = false }) {
                 onChange={handleChange}
                 className={`${inputBase} pl-10 pr-4 ${defaultInputBorder}`}
               >
-                {ROOMS.map((room) => (
+                {activeRooms.map((room) => (
                   <option
                     key={room.id}
                     value={room.name}
                     className={isDark ? 'bg-[#0C2116] text-[#FFFDF7]' : ''}
                   >
-                    {room.name} ({room.priceFormatted} / {room.unit})
+                    {room.name}
+                    {room.capacityLabel ? ` – ${room.capacityLabel}` : ''} ({room.priceFormatted} / {room.unit})
                   </option>
                 ))}
               </select>
