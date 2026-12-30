@@ -54,3 +54,45 @@ export const ROOMS = [
   },
 ];
 
+export const HOLIDAY_ROOMS = [
+  {
+    id: 'holiday-suit-room',
+    name: 'Suit Room',
+    capacity: 2,
+    capacityLabel: '2 Persons',
+    price: 2000,
+    priceFormatted: '₹2,000',
+    unit: 'Night',
+    image: '/images/rooms/holiday-suit.jpg',
+    alt: 'Thulasi Holidays Suit Room for 2 persons with crisp white linens and warm wood wardrobe',
+    detailDescription:
+      'A neat, private Suit Room at Thulasi Holidays designed comfortably for 2 persons, offering calm surroundings and warm village hospitality.',
+  },
+  {
+    id: 'holiday-premium-suit',
+    name: 'Premium Suit',
+    capacity: 4,
+    capacityLabel: '4 Persons',
+    price: 3500,
+    priceFormatted: '₹3,500',
+    unit: 'Night',
+    image: '/images/rooms/holiday-premium.jpg',
+    alt: 'Thulasi Holidays Premium Suit spacious room for 4 persons',
+    detailDescription:
+      'A spacious Premium Suit at Thulasi Holidays ideal for families or small groups of up to 4 persons, featuring extra room to relax and unwind.',
+  },
+  {
+    id: 'holiday-whole-cottage',
+    name: 'Whole Cottage',
+    capacity: 15,
+    capacityLabel: '15 Persons',
+    price: 15000,
+    priceFormatted: '₹15,000',
+    unit: 'Night',
+    image: '/images/rooms/holiday-cottage.jpg',
+    alt: 'Thulasi Holidays Whole Cottage surrounded by lush greenery for up to 15 persons',
+    detailDescription:
+      'Enjoy complete privacy with your entire family or group of up to 15 persons by booking the full Thulasi Holidays cottage surrounded by peaceful greenery.',
+  },
+];
+
