@@ -13,7 +13,7 @@ export const GALLERY_IMAGES = [
     "title": "Swimming Pool",
     "category": "Property",
     "featured": true,
-    "span": "sm:col-span-2 lg:col-span-3 md:row-span-1"
+    "span": "md:col-span-2 md:row-span-1"
   },
   {
     "id": "gal-1",
