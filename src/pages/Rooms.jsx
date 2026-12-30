@@ -117,7 +117,13 @@ export default function Rooms() {
       {/* Alternating Room Showcase Sections */}
       <section className="relative py-20 lg:py-28 bg-heritage-pattern overflow-hidden">
         <HeritageBackground />
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-20 lg:space-y-28">
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionHeading
+            eyebrow="Our Rooms"
+            title="Thulasi Residency"
+            className="mb-14 lg:mb-20"
+          />
+          <div className="space-y-20 lg:space-y-28">
           {ROOMS.map((room, idx) => {
             const imageLeft = idx % 2 === 0;
             return (
@@ -231,6 +237,7 @@ export default function Rooms() {
               </div>
             );
           })}
+          </div>
         </div>
       </section>
 
