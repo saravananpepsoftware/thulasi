@@ -22,28 +22,14 @@ export const ROOMS = [
     detailDescription:
       'Thoughtfully maintained for cleanliness and calm, our Suit Room offers a welcoming space to unwind during your visit to Mannargudi. Enjoy quiet surroundings and warm homestay care at an accessible tariff.',
   },
+  ,
   {
-    id: 'deluxe-room',
-    name: 'Deluxe Room',
-    count: 2,
-    countLabel: '2 Rooms',
-    price: 3000,
-    priceFormatted: '₹3,000',
-    unit: 'Night',
-    image: '/images/rooms/room-deluxe.jpg',
-    alt: 'Deluxe Room at Thulasi Residency featuring spotless interiors and warm wood furnishings',
-    shortDescription:
-      'A spacious private accommodation designed for guests seeking added comfort and quiet elegance.',
-    detailDescription:
-      'Generously arranged with warm natural tones and soft daylight, the Deluxe Room provides a serene sanctuary to relax after a day in Mannargudi. Maintained to high standards of cleanliness and welcoming hospitality.',
-  },
-  {
-    id: 'premium-room',
-    name: 'Premium Room',
+    id: 'premium Deluxe room',
+    name: 'Premium Deluxe Room',
     count: 1,
     countLabel: '1 Room',
-    price: 4000,
-    priceFormatted: '₹4,000',
+    price: 5000,
+    priceFormatted: '₹5,000',
     unit: 'Night',
     image: '/images/rooms/room-premium.jpg',
     alt: 'Premium Room at Thulasi Residency with spacious layout and warm lighting',

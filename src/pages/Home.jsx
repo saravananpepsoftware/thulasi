@@ -354,7 +354,7 @@ export default function Home() {
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Header */}
-          <div className="text-center max-w-3xl mx-auto mb-10">
+          <div className="text-center max-w-4xl mx-auto mb-10">
             <div className="inline-flex items-center gap-3 mb-2.5">
               <span className="h-[1px] w-8 sm:w-10 bg-[#D99A20]" />
               <span className="text-[11px] sm:text-xs font-semibold tracking-[0.22em] uppercase text-[#C28818]">
@@ -403,8 +403,14 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Three Room Cards */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+          {/* Room Cards — auto-balanced for 2 or 3 rooms */}
+          <div
+            className={`grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 ${
+              ROOMS.length === 2
+                ? 'max-w-4xl mx-auto'
+                : 'lg:grid-cols-3'
+            }`}
+          >
             {ROOMS.map((room, idx) => (
               <RoomCard key={room.id} room={room} index={idx} />
             ))}
