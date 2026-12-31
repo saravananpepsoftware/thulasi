@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { BedDouble, Leaf, Phone, Users } from 'lucide-react';
+import { Leaf, Phone, Users } from 'lucide-react';
 import { WhatsAppIcon } from '../components/WhatsAppButton';
 import PageMeta from '../components/PageMeta';
 import SectionHeading from '../components/SectionHeading';
@@ -145,10 +145,6 @@ export default function Rooms() {
                       loading="lazy"
                       className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
                     />
-                    <div className="absolute top-4 left-4 inline-flex items-center gap-1.5 rounded-full bg-[#FFFDF7]/95 border border-[#D99A20]/45 px-3.5 py-1.5 text-xs font-semibold text-[#164A32] shadow-sm">
-                      <BedDouble className="w-3.5 h-3.5 text-[#43834B]" />
-                      <span>Total Rooms: {room.count}</span>
-                    </div>
                   </div>
                 </Reveal>
 

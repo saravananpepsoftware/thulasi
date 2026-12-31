@@ -15,8 +15,7 @@ const BADGE_ICONS = {
 
 export default function RoomCard({ room, index = 0, propertyName }) {
   const BadgeIcon = BADGE_ICONS[room.id] || BedDouble;
-  const badgeText =
-    room.countLabel || (room.capacityLabel ? `For ${room.capacityLabel}` : '');
+  const badgeText = room.capacityLabel ? `For ${room.capacityLabel}` : '';
   const description = room.shortDescription || room.detailDescription;
   const whatsAppRoomLabel = propertyName
     ? `${propertyName} – ${room.name}${room.capacityLabel ? ` (${room.capacityLabel})` : ''}`
@@ -39,11 +38,13 @@ export default function RoomCard({ room, index = 0, propertyName }) {
           className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         />
 
-        {/* Room count / capacity pill badge */}
-        <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#FFFDF7]/96 backdrop-blur-sm border border-[#DFBC71] px-3.5 py-1 text-xs font-semibold text-[#164A32] shadow-sm">
-          <BadgeIcon className="w-3.5 h-3.5 text-[#3F7E3D]" strokeWidth={1.9} />
-          <span>{badgeText}</span>
-        </div>
+        {/* Capacity pill badge (shown when capacityLabel is defined) */}
+        {badgeText && (
+          <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#FFFDF7]/96 backdrop-blur-sm border border-[#DFBC71] px-3.5 py-1 text-xs font-semibold text-[#164A32] shadow-sm">
+            <BadgeIcon className="w-3.5 h-3.5 text-[#3F7E3D]" strokeWidth={1.9} />
+            <span>{badgeText}</span>
+          </div>
+        )}
 
         {/* Soft organic cream wave cutting across bottom of photo */}
         <svg
