@@ -195,7 +195,7 @@ export default function Footer() {
             className="hover:text-[#F4D58A] underline underline-offset-4 decoration-[#F4D58A]/60 hover:decoration-[#F4D58A] transition-colors"
           >
             Designed and Developed by{' '}
-            <span className="font-semibold text-[#F4D58A]">PEP Software</span>
+            <span className="font-semibold text-[#F4D58A]">Pep Software</span>
           </a>
           <p>Mannargudi, Thiruvarur District, Tamil Nadu</p>
         </div>
