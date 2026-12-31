@@ -362,7 +362,7 @@ export default function Home() {
             </div>
 
             <h2 className="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] font-semibold text-[#10442C] leading-[1.08] tracking-tight">
-              Comfortable Rooms for Every Stay
+              Thulasi Residency
             </h2>
 
             <div className="flex items-center justify-center gap-3 my-4">
@@ -375,7 +375,8 @@ export default function Home() {
             </div>
 
             <p className="text-[15px] sm:text-base text-[#2E3C34] font-medium">
-              Find your perfect space to relax and unwind.
+              Comfortable rooms for every stay. Find your perfect space to relax
+              and unwind.
             </p>
 
             {/* 4 slim amenity pill badges */}
