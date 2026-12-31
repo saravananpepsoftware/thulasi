@@ -7,6 +7,7 @@ const BADGE_ICONS = {
   'suit-room': BedDouble,
   'deluxe-room': Snowflake,
   'premium-room': Briefcase,
+  'premium-deluxe-room': Briefcase,
   'holiday-suit-room': Users,
   'holiday-premium-suit': Users,
   'holiday-whole-cottage': Home,
@@ -66,8 +67,8 @@ export default function RoomCard({ room, index = 0, propertyName }) {
       {/* Card Body */}
       <div className="px-5 sm:px-6 pt-3 pb-6 flex flex-col flex-1">
         <div className="flex items-start justify-between gap-3">
-          <div>
-            <h3 className="font-serif text-[1.85rem] font-bold text-[#10442C] leading-tight">
+          <div className="min-w-0">
+            <h3 className="font-serif text-[1.6rem] sm:text-[1.72rem] font-bold text-[#10442C] leading-tight">
               {room.name}
             </h3>
             <div className="w-16 h-[1.5px] bg-gradient-to-r from-[#D99A20] to-[#F4D58A]/40 mt-1.5" />
@@ -83,7 +84,7 @@ export default function RoomCard({ room, index = 0, propertyName }) {
           </div>
         </div>
 
-        <p className="mt-3.5 text-[13.5px] sm:text-[14px] text-[#35433B] leading-relaxed mb-6 flex-1">
+        <p className="mt-3.5 text-[13.5px] sm:text-[14px] text-[#35433B] leading-relaxed text-justify mb-6 flex-1">
           {description}
         </p>
 

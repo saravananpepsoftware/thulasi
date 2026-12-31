@@ -22,9 +22,8 @@ export const ROOMS = [
     detailDescription:
       'Thoughtfully maintained for cleanliness and calm, our Suit Room offers a welcoming space to unwind during your visit to Mannargudi. Enjoy quiet surroundings and warm homestay care at an accessible tariff.',
   },
-  ,
   {
-    id: 'premium Deluxe room',
+    id: 'premium-deluxe-room',
     name: 'Premium Deluxe Room',
     count: 1,
     countLabel: '1 Room',
