@@ -1,16 +1,25 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, BedDouble, CalendarCheck, Snowflake, Briefcase } from 'lucide-react';
+import { ArrowRight, BedDouble, CalendarCheck, Snowflake, Briefcase, Users, Home } from 'lucide-react';
 import { buildRoomWhatsAppUrl } from '../utils/whatsapp';
 
 const BADGE_ICONS = {
   'suit-room': BedDouble,
   'deluxe-room': Snowflake,
   'premium-room': Briefcase,
+  'holiday-suit-room': Users,
+  'holiday-premium-suit': Users,
+  'holiday-whole-cottage': Home,
 };
 
-export default function RoomCard({ room, index = 0 }) {
+export default function RoomCard({ room, index = 0, propertyName }) {
   const BadgeIcon = BADGE_ICONS[room.id] || BedDouble;
+  const badgeText =
+    room.countLabel || (room.capacityLabel ? `For ${room.capacityLabel}` : '');
+  const description = room.shortDescription || room.detailDescription;
+  const whatsAppRoomLabel = propertyName
+    ? `${propertyName} – ${room.name}${room.capacityLabel ? ` (${room.capacityLabel})` : ''}`
+    : room.name;
 
   return (
     <motion.article
@@ -29,10 +38,10 @@ export default function RoomCard({ room, index = 0 }) {
           className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
         />
 
-        {/* Room count pill badge */}
+        {/* Room count / capacity pill badge */}
         <div className="absolute top-3.5 left-3.5 inline-flex items-center gap-1.5 rounded-full bg-[#FFFDF7]/96 backdrop-blur-sm border border-[#DFBC71] px-3.5 py-1 text-xs font-semibold text-[#164A32] shadow-sm">
           <BadgeIcon className="w-3.5 h-3.5 text-[#3F7E3D]" strokeWidth={1.9} />
-          <span>{room.countLabel}</span>
+          <span>{badgeText}</span>
         </div>
 
         {/* Soft organic cream wave cutting across bottom of photo */}
@@ -75,7 +84,7 @@ export default function RoomCard({ room, index = 0 }) {
         </div>
 
         <p className="mt-3.5 text-[13.5px] sm:text-[14px] text-[#35433B] leading-relaxed mb-6 flex-1">
-          {room.shortDescription}
+          {description}
         </p>
 
         {/* Pill Action Buttons */}
@@ -89,7 +98,7 @@ export default function RoomCard({ room, index = 0 }) {
           </Link>
 
           <a
-            href={buildRoomWhatsAppUrl(room.name, room.priceFormatted)}
+            href={buildRoomWhatsAppUrl(whatsAppRoomLabel, room.priceFormatted)}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center gap-1.5 rounded-full bg-[#10442C] text-[#FFFDF7] border border-[#10442C] px-3 py-2.5 text-[13px] font-semibold hover:bg-[#19573a] hover:border-[#D99A20] shadow-sm transition-colors whitespace-nowrap"

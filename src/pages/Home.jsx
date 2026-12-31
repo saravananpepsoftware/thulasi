@@ -16,6 +16,7 @@ import {
   Utensils,
   Laptop,
   AirVent,
+  Users,
 } from 'lucide-react';
 import Hero from '../components/Hero';
 import SectionHeading from '../components/SectionHeading';
@@ -23,7 +24,8 @@ import RoomCard from '../components/RoomCard';
 import Reveal, { GoldLineReveal } from '../components/Reveal';
 import WhatsAppButton from '../components/WhatsAppButton';
 import PageMeta from '../components/PageMeta';
-import { ROOMS } from '../data/rooms';
+import HeritageBackground from '../components/HeritageBackground';
+import { ROOMS, HOLIDAY_ROOMS } from '../data/rooms';
 import { GALLERY_IMAGES } from '../data/gallery';
 import { SITE } from '../data/site';
 
@@ -423,6 +425,84 @@ export default function Home() {
         </div>
 
 
+      </section>
+
+      {/* Section 3B: Thulasi Holidays */}
+      <section className="relative py-20 lg:py-28 bg-heritage-pattern overflow-hidden">
+        <HeritageBackground />
+
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center max-w-3xl mx-auto mb-10">
+            <div className="inline-flex items-center gap-3 mb-2.5">
+              <span className="h-[1px] w-8 sm:w-10 bg-[#D99A20]" />
+              <span className="text-[11px] sm:text-xs font-semibold tracking-[0.22em] uppercase text-[#C28818]">
+                Holiday Stays
+              </span>
+              <span className="h-[1px] w-8 sm:w-10 bg-[#D99A20]" />
+            </div>
+
+            <h2 className="font-serif text-4xl sm:text-5xl lg:text-[3.35rem] font-semibold text-[#10442C] leading-[1.08] tracking-tight">
+              Thulasi Holidays
+            </h2>
+
+            <div className="flex items-center justify-center gap-3 my-4">
+              <span className="h-[1px] w-16 sm:w-20 bg-gradient-to-r from-transparent to-[#D99A20]" />
+              <Leaf
+                className="w-5 h-5 text-[#3F7E3D] fill-[#7BB347]/40 -rotate-12 shrink-0"
+                strokeWidth={1.6}
+              />
+              <span className="h-[1px] w-16 sm:w-20 bg-gradient-to-l from-transparent to-[#D99A20]" />
+            </div>
+
+            <p className="text-[15px] sm:text-base text-[#2E3C34] font-medium">
+              Private suites and full cottage stays for couples, families, and
+              groups.
+            </p>
+
+            {/* 3 slim highlight pills */}
+            <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5 sm:gap-3.5">
+              {[
+                { label: 'Couples & Families', icon: Users },
+                { label: 'Full Cottage Stay', icon: Trees },
+                { label: 'Veg Only', icon: Coffee },
+              ].map((pill) => {
+                const Icon = pill.icon;
+                return (
+                  <span
+                    key={pill.label}
+                    className="inline-flex items-center gap-2 rounded-full bg-[#FFFCF4]/95 border border-[#DFC079] px-4 py-1.5 text-[12.5px] sm:text-[13px] font-semibold text-[#164A32] shadow-[0_4px_12px_rgba(217,154,32,0.08)]"
+                  >
+                    <Icon className="w-4 h-4 text-[#3F7E3D]" strokeWidth={1.8} />
+                    <span>{pill.label}</span>
+                  </span>
+                );
+              })}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-7">
+            {HOLIDAY_ROOMS.map((room, idx) => (
+              <RoomCard
+                key={room.id}
+                room={room}
+                index={idx}
+                propertyName="Thulasi Holidays"
+              />
+            ))}
+          </div>
+
+          <div className="mt-12 flex items-center justify-center gap-4 sm:gap-6">
+            <span className="hidden sm:block h-[1.5px] w-20 bg-gradient-to-r from-transparent to-[#D99A20]" />
+            <Link
+              to="/rooms#holiday-suit-room"
+              className="inline-flex items-center justify-center gap-2.5 rounded-full bg-[#FFFFFF] text-[#10442C] border border-[#D99A20]/60 px-8 py-3.5 text-sm font-semibold tracking-wide hover:bg-[#10442C] hover:text-[#FFFDF7] hover:border-[#10442C] shadow-[0_8px_22px_rgba(22,74,50,0.1)] transition-all duration-300"
+            >
+              <span>Explore Thulasi Holidays</span>
+              <ArrowRight className="w-4 h-4 text-[#B77912]" />
+            </Link>
+            <span className="hidden sm:block h-[1.5px] w-20 bg-gradient-to-l from-transparent to-[#D99A20]" />
+          </div>
+        </div>
       </section>
 
       {/* Section 4: Why Choose Us? */}
