@@ -186,8 +186,17 @@ export default function Footer() {
 
       {/* Bottom Copyright Strip over the mossy stone wall */}
       <div className="relative z-10 border-t border-[#FFFDF7]/25">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-medium text-[#FFFDF7] drop-shadow-[0_1px_3px_rgba(0,0,0,0.65)]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-medium text-[#FFFDF7] drop-shadow-[0_1px_3px_rgba(0,0,0,0.65)] text-center sm:text-left">
           <p>© 2026 Thulasi Residency. All Rights Reserved.</p>
+          <a
+            href="https://pepsoftwares.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[#F4D58A] underline underline-offset-4 decoration-[#F4D58A]/60 hover:decoration-[#F4D58A] transition-colors"
+          >
+            Designed and Developed by{' '}
+            <span className="font-semibold text-[#F4D58A]">PEP Software</span>
+          </a>
           <p>Mannargudi, Thiruvarur District, Tamil Nadu</p>
         </div>
       </div>
